@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "833616143447",
+    "project_id": "eats-r60qfx",
+    "storage_bucket": "eats-r60qfx.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:833616143447:android:d5a48a524c19eb5c802f12",
+        "android_client_info": {
+          "package_name": "com.mycompany.midas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCrUJcN1UXmTE8fZBNQKnaGIrsPUz0LK3I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

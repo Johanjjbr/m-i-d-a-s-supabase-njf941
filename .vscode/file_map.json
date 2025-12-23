@@ -1,0 +1,186 @@
+{
+  "batch_insert_clientes1.dart": {
+    "old_identifier_name": "batchInsertClientes1",
+    "new_identifier_name": "batchInsertClientes1",
+    "type": "A",
+    "is_deleted": false,
+    "current_checksum": "1a4bdc98c8044b3bd456dd0ba59cbeb6a6f19ea09ee8662b7add17d043714bcc",
+    "original_checksum": "1a4bdc98c8044b3bd456dd0ba59cbeb6a6f19ea09ee8662b7add17d043714bcc"
+  },
+  "batch_insert_articulos.dart": {
+    "old_identifier_name": "batchInsertArticulos",
+    "new_identifier_name": "batchInsertArticulos",
+    "type": "A",
+    "is_deleted": false,
+    "current_checksum": "7392e0419edcb03a18e7d2d8cfbad8a6e378e8d8917b6bdf18db68eedaf87bcb",
+    "original_checksum": "7392e0419edcb03a18e7d2d8cfbad8a6e378e8d8917b6bdf18db68eedaf87bcb"
+  },
+  "sync_encabezados_masivo.dart": {
+    "old_identifier_name": "syncEncabezadosMasivo",
+    "new_identifier_name": "syncEncabezadosMasivo",
+    "type": "A",
+    "is_deleted": false,
+    "current_checksum": "e529745fedda818bfeea5e531f1034734c82010e4c41f722c14b5beee012926b",
+    "original_checksum": "e529745fedda818bfeea5e531f1034734c82010e4c41f722c14b5beee012926b"
+  },
+  "batch_insert_precios.dart": {
+    "old_identifier_name": "batchInsertPrecios",
+    "new_identifier_name": "batchInsertPrecios",
+    "type": "A",
+    "is_deleted": false,
+    "current_checksum": "a92f7065d6ba931c2ad6a0ad20c183d8a898ef1d0d73e74b05440d0bbb9f8e23",
+    "original_checksum": "a92f7065d6ba931c2ad6a0ad20c183d8a898ef1d0d73e74b05440d0bbb9f8e23"
+  },
+  "get_unique_price_lists2.dart": {
+    "old_identifier_name": "getUniquePriceLists2",
+    "new_identifier_name": "getUniquePriceLists2",
+    "type": "A",
+    "is_deleted": false,
+    "current_checksum": "3827c6ffa9c827b7f5a103ddd1d4d5ef832ac2aabcf1b2fbb910b1db6077b2ab",
+    "original_checksum": "3827c6ffa9c827b7f5a103ddd1d4d5ef832ac2aabcf1b2fbb910b1db6077b2ab"
+  },
+  "batch_insert_listacabe.dart": {
+    "old_identifier_name": "batchInsertListacabe",
+    "new_identifier_name": "batchInsertListacabe",
+    "type": "A",
+    "is_deleted": false,
+    "current_checksum": "65730a1ac80d691019a41a7cfde2b708c75d7d2aaff3a3edc49a624382995315",
+    "original_checksum": "65730a1ac80d691019a41a7cfde2b708c75d7d2aaff3a3edc49a624382995315"
+  },
+  "sync_articulos_masivo.dart": {
+    "old_identifier_name": "syncArticulosMasivo",
+    "new_identifier_name": "syncArticulosMasivo",
+    "type": "A",
+    "is_deleted": false,
+    "current_checksum": "0efddc487016bd5484c9b726e3e4d5a67ff26d399cfd18d0c4bc8115b0dbf243",
+    "original_checksum": "0efddc487016bd5484c9b726e3e4d5a67ff26d399cfd18d0c4bc8115b0dbf243"
+  },
+  "sync_precios_por_encabezados.dart": {
+    "old_identifier_name": "syncPreciosPorEncabezados",
+    "new_identifier_name": "syncPreciosPorEncabezados",
+    "type": "A",
+    "is_deleted": false,
+    "current_checksum": "5676275635e1b6cc6722f56ac818dce84bbef8509230a4e1cc1e0111b301f182",
+    "original_checksum": "5676275635e1b6cc6722f56ac818dce84bbef8509230a4e1cc1e0111b301f182"
+  },
+  "sync_ultimas_visitas.dart": {
+    "old_identifier_name": "syncUltimasVisitas",
+    "new_identifier_name": "syncUltimasVisitas",
+    "type": "A",
+    "is_deleted": false,
+    "current_checksum": "e3b3a73493573306a100a7caba7bffc0fc962f812f88386cd0ba24f1182efead",
+    "original_checksum": "e3b3a73493573306a100a7caba7bffc0fc962f812f88386cd0ba24f1182efead"
+  },
+  "sync_pedidos_abiertos.dart": {
+    "old_identifier_name": "syncPedidosAbiertos",
+    "new_identifier_name": "syncPedidosAbiertos",
+    "type": "A",
+    "is_deleted": false,
+    "current_checksum": "1ffd507dd3ae13a4735a5a108e08c1409f9b5463525794851dba86d888ad6434",
+    "original_checksum": "1ffd507dd3ae13a4735a5a108e08c1409f9b5463525794851dba86d888ad6434"
+  },
+  "sync_stock_por_deposito.dart": {
+    "old_identifier_name": "syncStockPorDeposito",
+    "new_identifier_name": "syncStockPorDeposito",
+    "type": "A",
+    "is_deleted": false,
+    "current_checksum": "55b927c5647afebe23f81a74fc422652d7644a97405a971e1544f4284a6b59cd",
+    "original_checksum": "55b927c5647afebe23f81a74fc422652d7644a97405a971e1544f4284a6b59cd"
+  },
+  "batch_insert_marcas.dart": {
+    "old_identifier_name": "batchInsertMarcas",
+    "new_identifier_name": "batchInsertMarcas",
+    "type": "A",
+    "is_deleted": false,
+    "current_checksum": "1e0cb86b7f86191d844d4fedb75eb10c6b31957359b0452834c6bc692626bf92",
+    "original_checksum": "1e0cb86b7f86191d844d4fedb75eb10c6b31957359b0452834c6bc692626bf92"
+  },
+  "batch_insert_grupos.dart": {
+    "old_identifier_name": "batchInsertGrupos",
+    "new_identifier_name": "batchInsertGrupos",
+    "type": "A",
+    "is_deleted": false,
+    "current_checksum": "c41dedf6ee0ce13513d0dc161884b48d3e645f15be6b2e79284e229a709e55f8",
+    "original_checksum": "c41dedf6ee0ce13513d0dc161884b48d3e645f15be6b2e79284e229a709e55f8"
+  },
+  "batch_insert_monedas.dart": {
+    "old_identifier_name": "batchInsertMonedas",
+    "new_identifier_name": "batchInsertMonedas",
+    "type": "A",
+    "is_deleted": false,
+    "current_checksum": "553e96bfc742cb210b1ba9b64318b1f7d00307c1112a8b99476bfbe558298e2b",
+    "original_checksum": "553e96bfc742cb210b1ba9b64318b1f7d00307c1112a8b99476bfbe558298e2b"
+  },
+  "clear_all_tables.dart": {
+    "old_identifier_name": "clearAllTables",
+    "new_identifier_name": "clearAllTables",
+    "type": "A",
+    "is_deleted": false,
+    "current_checksum": "f7029544286ebf33ca26ebc08b9ff75e2b2dc76c4a277afb56e7d7a564e6cbed",
+    "original_checksum": "f7029544286ebf33ca26ebc08b9ff75e2b2dc76c4a277afb56e7d7a564e6cbed"
+  },
+  "sync_cta_cte.dart": {
+    "old_identifier_name": "syncCtaCte",
+    "new_identifier_name": "syncCtaCte",
+    "type": "A",
+    "is_deleted": false,
+    "current_checksum": "d49ddaee0fad65e333f39eacdea8e3cf4ed62e63b5b6d72752535329ab0fc762",
+    "original_checksum": "d49ddaee0fad65e333f39eacdea8e3cf4ed62e63b5b6d72752535329ab0fc762"
+  },
+  "sync_visitas.dart": {
+    "old_identifier_name": "syncVisitas",
+    "new_identifier_name": "syncVisitas",
+    "type": "A",
+    "is_deleted": false,
+    "current_checksum": "6678c14aaa0d45e7ab96a1fbfa910e640faec2797fbe28ec39b8392975732400",
+    "original_checksum": "6678c14aaa0d45e7ab96a1fbfa910e640faec2797fbe28ec39b8392975732400"
+  },
+  "upload_pending_data.dart": {
+    "old_identifier_name": "uploadPendingData",
+    "new_identifier_name": "uploadPendingData",
+    "type": "A",
+    "is_deleted": false,
+    "current_checksum": "259f86edc346e8c2f0f16795d4914acf295fbb2a5093d06174460322563ff22f",
+    "original_checksum": "259f86edc346e8c2f0f16795d4914acf295fbb2a5093d06174460322563ff22f"
+  },
+  "guardar_pedido_local.dart": {
+    "old_identifier_name": "guardarPedidoLocal",
+    "new_identifier_name": "guardarPedidoLocal",
+    "type": "A",
+    "is_deleted": false,
+    "current_checksum": "5163aea69a756e6fb375f52f74f86236ec521f84b019f4f89303da5f04579d66",
+    "original_checksum": "5163aea69a756e6fb375f52f74f86236ec521f84b019f4f89303da5f04579d66"
+  },
+  "sync_visitas_por_vendedor.dart": {
+    "old_identifier_name": "syncVisitasPorVendedor",
+    "new_identifier_name": "syncVisitasPorVendedor",
+    "type": "A",
+    "is_deleted": false,
+    "current_checksum": "7410f426246d511aab1ef61d5d53428a122a50476e3198807564f712babce711",
+    "original_checksum": "7410f426246d511aab1ef61d5d53428a122a50476e3198807564f712babce711"
+  },
+  "check_internet_connection.dart": {
+    "old_identifier_name": "checkInternetConnection",
+    "new_identifier_name": "checkInternetConnection",
+    "type": "A",
+    "is_deleted": false,
+    "current_checksum": "e7f2c6aa827a463ee5e12060e90b0366be92a99303af5d1d7f26774720d28156",
+    "original_checksum": "e7f2c6aa827a463ee5e12060e90b0366be92a99303af5d1d7f26774720d28156"
+  },
+  "custom_functions.dart": {
+    "old_identifier_name": "CustomFunctions",
+    "new_identifier_name": "CustomFunctions",
+    "type": "F",
+    "is_deleted": false,
+    "current_checksum": "2533e19334c067f950d4dcc2791410443c9e849314a3cb9f4300ff623bf02ca9",
+    "original_checksum": "2533e19334c067f950d4dcc2791410443c9e849314a3cb9f4300ff623bf02ca9"
+  },
+  "pubspec.yaml": {
+    "old_identifier_name": "pubspec.yaml",
+    "new_identifier_name": "pubspec.yaml",
+    "type": "D",
+    "is_deleted": false,
+    "current_checksum": "cee7850637a442730a113414252cf48e64e922f4e0702ff8be3a689db32981cd",
+    "original_checksum": "cee7850637a442730a113414252cf48e64e922f4e0702ff8be3a689db32981cd"
+  }
+}
